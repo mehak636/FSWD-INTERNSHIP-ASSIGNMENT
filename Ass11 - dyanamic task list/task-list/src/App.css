@@ -1,0 +1,96 @@
+body{
+margin:0;
+font-family: "Segoe UI", sans-serif;
+background: linear-gradient(135deg,#667eea,#764ba2);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+background:white;
+padding:40px;
+border-radius:14px;
+width:450px;
+box-shadow:0 12px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+text-align:center;
+font-size:36px;
+margin-bottom:8px;
+}
+
+.count{
+text-align:center;
+color:gray;
+margin-bottom:20px;
+font-size:18px;
+}
+
+.inputArea{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+input[type="text"]{
+flex:1;
+padding:14px;
+font-size:20px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+button{
+padding:12px 18px;
+background:#667eea;
+border:none;
+color:white;
+border-radius:6px;
+cursor:pointer;
+font-size:18px;
+}
+
+button:hover{
+background:#5563d1;
+}
+
+ul{
+list-style:none;
+padding:0;
+margin:0;
+}
+
+li{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:14px;
+background:#f4f4f4;
+margin-bottom:10px;
+border-radius:6px;
+font-size:22px;
+}
+
+.taskLeft{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.completed span{
+text-decoration: line-through;
+color:gray;
+}
+
+.removeBtn{
+background:#ff4d4d;
+font-size:16px;
+padding:8px 12px;
+}
+
+.removeBtn:hover{
+background:#e03c3c;
+}

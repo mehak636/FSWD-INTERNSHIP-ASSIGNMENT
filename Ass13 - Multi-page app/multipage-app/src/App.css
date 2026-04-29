@@ -1,0 +1,126 @@
+/* Global Styling */
+
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#6a11cb,#2575fc);
+  min-height:100vh;
+}
+
+/* Navbar */
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 60px;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(12px);
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+.logo{
+  font-size:32px;
+  font-weight:bold;
+  color:white;
+}
+
+/* Navigation Links */
+
+.nav-links a{
+  margin-left:35px;
+  text-decoration:none;
+  font-size:22px;
+  font-weight:500;
+  color:white;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#ffd369;
+  transform:scale(1.1);
+}
+
+/* Main Container */
+
+.container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  padding-top:120px; /* pushes content below navbar */
+}
+/* Card Layout */
+
+.card{
+  width:650px;
+  padding:50px;
+  margin-top:40px;
+  background:white;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+/* Titles */
+
+.card h1{
+  font-size:44px;
+  margin-bottom:20px;
+  color:#333;
+}
+
+/* Text */
+
+.card p{
+  font-size:22px;
+  line-height:1.8;
+  color:#555;
+}
+
+/* Highlight text */
+
+.highlight{
+  color:#6a11cb;
+  font-weight:bold;
+}
+
+/* Button */
+
+.btn{
+  margin-top:25px;
+  padding:14px 35px;
+  font-size:20px;
+  border:none;
+  border-radius:30px;
+  background:#6a11cb;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#2575fc;
+  transform:scale(1.05);
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  margin-top:20px;
+}
+
+input, textarea{
+  padding:12px;
+  font-size:18px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+textarea{
+  height:120px;
+  resize:none;
+}
+

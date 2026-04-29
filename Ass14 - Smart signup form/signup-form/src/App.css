@@ -1,0 +1,69 @@
+/* Page Background */
+
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fad0c4,#fbc2eb);
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* Form Container */
+
+.form-container{
+  background:white;
+  padding:50px;
+  width:420px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* Title */
+
+h1{
+  font-size:38px;
+  margin-bottom:25px;
+  color:#333;
+}
+
+/* Inputs */
+
+input{
+  width:100%;
+  padding:15px;
+  margin:12px 0;
+  border-radius:10px;
+  border:1px solid #ccc;
+  font-size:20px;
+}
+
+/* Button */
+
+button{
+  width:100%;
+  padding:15px;
+  margin-top:15px;
+  border:none;
+  border-radius:10px;
+  background:#ff758c;
+  color:white;
+  font-size:22px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#ff5e78;
+  transform:scale(1.05);
+}
+
+/* Message */
+
+.message{
+  margin-top:20px;
+  font-size:20px;
+  font-weight:bold;
+}

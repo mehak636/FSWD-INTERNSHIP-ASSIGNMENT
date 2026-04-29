@@ -1,0 +1,63 @@
+/* GLOBAL TEXT */
+body {
+  font-size: 18px; /* increase base size */
+}
+
+/* MAIN HEADING */
+h1 {
+  font-size: 42px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* NAVBAR */
+.navbar h2 {
+  font-size: 30px;
+}
+
+.navbar button {
+  font-size: 18px;
+  padding: 10px 15px;
+}
+
+/* SEARCH INPUT */
+input {
+  font-size: 18px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 20px;
+}
+
+/* PRODUCT NAME */
+.card h2 {
+  font-size: 20px;
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+/* PRICE */
+.price {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* RATING */
+.rating {
+  font-size: 16px;
+}
+
+/* BUTTON */
+button {
+  font-size: 16px;
+  padding: 10px;
+}
+
+/* CART TEXT */
+.cart h2 {
+  font-size: 24px;
+}
+
+.cart p {
+  font-size: 18px;
+}
